@@ -9,7 +9,8 @@
     "url": "https://brocco.cloud"
   },
   "homepage": "https://brocco.cloud",
-  "icon": "./logo.png",
+  "repository": "https://github.com/78-east-labs/broccoli-claude-plugin",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://brocco.cloud/connect-claude",
   "supportUrl": "https://brocco.cloud/connect-claude",
   "privacyPolicyUrl": "https://brocco.cloud/privacy",
