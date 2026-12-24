@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "broccoli": {
+      "type": "http",
+      "url": "https://brocco.cloud/api/mcp"
+    }
+  }
+}

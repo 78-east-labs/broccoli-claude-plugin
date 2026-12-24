@@ -1,0 +1,18 @@
+{
+  "name": "broccoli",
+  "displayName": "Broccoli",
+  "version": "1.0.0",
+  "description": "Ask about your team's roadmap, issues and docs, and make the updates your team allows. Plan your day, write a status update, file an issue, trace a ticket back to the roadmap, or see what is at risk this quarter.",
+  "author": {
+    "name": "78 East Labs",
+    "email": "hello@78eastlabs.com",
+    "url": "https://brocco.cloud"
+  },
+  "homepage": "https://brocco.cloud",
+  "icon": "./logo.png",
+  "documentationUrl": "https://brocco.cloud/connect-claude",
+  "supportUrl": "https://brocco.cloud/connect-claude",
+  "privacyPolicyUrl": "https://brocco.cloud/privacy",
+  "license": "MIT",
+  "keywords": ["roadmap", "issues", "docs", "planning", "status-update", "project-management"]
+}
